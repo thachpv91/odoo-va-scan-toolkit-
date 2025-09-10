@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  odoo-va-scan:
+    build: .
+    container_name: odoo-va-scan
+    stdin_open: true   # Cho phép nhập từ bàn phím
+    tty: true
+    volumes:
+      - ./reports:/app/reports
+      - ./odoo_source:/app/odoo
